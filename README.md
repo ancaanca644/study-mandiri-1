@@ -42,14 +42,14 @@ Repositori ini dibuat untuk mendokumentasikan progres, kode, data, dan laporan d
 | 02 | 25 September 2026 | *reported* |
 | 03 | 2 Oktober 2026 | *reported* |
 | 04 | 9 Oktober 2026 | *reported* |
-| 06 | 16 Oktober 2026 | ⏳ *Pending* |
-| 07 | 23 Oktober 2026 | ⏳ *Pending* |
-| 08 | 30 Oktober 2026 | ⏳ *Pending* |
-| 09 | 6 November 2026 | ⏳ *Pending* |
-| 10 | 13 November 2026 | ⏳ *Pending* |
-| 11 | 20 November 2026 | ⏳ *Pending* |
-| 12 | 27 November 2026 | ⏳ *Pending* |
-| 13 | 4 Desember 2026 | ⏳ *Pending* |
+| 05 | 16 Oktober 2026 | ⏳ *Pending* |
+| 06 | 23 Oktober 2026 | ⏳ *Pending* |
+| 07 | 30 Oktober 2026 | ⏳ *Pending* |
+| 08 | 6 November 2026 | ⏳ *Pending* |
+| 09 | 13 November 2026 | ⏳ *Pending* |
+| 10 | 20 November 2026 | ⏳ *Pending* |
+| 11 | 27 November 2026 | ⏳ *Pending* |
+| 12 | 4 Desember 2026 | ⏳ *Pending* |
 
 ---
 ## 📄 Lisensi & Hak Cipta
